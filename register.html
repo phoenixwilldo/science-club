@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Project | Science Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Science Club Logo">
+      <span>Science Club</span>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="register.html" class="active">Project Registration</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <section class="registration-page">
+    <h1>Register Your Project</h1>
+    <form action="submit.php" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="text" name="project" placeholder="Project Name" required>
+      <input type="number" name="year" placeholder="Year (e.g., 2025)" required>
+      <input type="url" name="photo" placeholder="Project Photo URL (optional)">
+      <button type="submit">Submit</button>
+    </form>
+    <p class="note">Your submission will be reviewed privately by the Science Club team.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Science Club. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
